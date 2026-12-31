@@ -69,6 +69,7 @@ Aggregate accuracy hides *how* and *where* models break. Resources focused on
 per-instance failure analysis:
 
 - [reasoning-model-failure-analysis-companion](https://github.com/abhijeetgupta02/reasoning-model-failure-analysis-companion) — Sanitized public companion for forced-reconsideration LLM failure analysis, with synthetic goal-betrayal and partial-undo artifacts.
+- [Document grounding case set](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding) — Pairs synthetic policy questions with case-level results to show when a citation supports a different amount from the answer.
 - _Open call:_ contribute interpretability tools and datasets aimed at diagnosing reasoning failures.
 
 ## Leaderboards
